@@ -7,4 +7,4 @@
 * Place Master-Details entities in a separate perspective
 * Use `Dropdown` widget for hard dependencies with `Id` and `Name` for `Dropdown key` and `Dropdown value` respectively
 * Use suffix `Entry` for ledger type of entities
-* For all the (`Company` dependent) documents use relation to a `Company` entity
+* For all the (`Company` dependent) documents use relation to a `Company` entity by default
