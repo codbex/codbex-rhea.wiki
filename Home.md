@@ -10,6 +10,6 @@ Welcome to the codbex-rhea wiki!
 * Use CamelUpperCase for perspective names (no spaces in the keys)
 * Place Master-Details entities in a separate perspective
 * Use `Dropdown` widget for hard dependencies with `Id` and `Name` for `Dropdown key` and `Dropdown value` respectively
-* Use suffix `Entry` for ledger type of entities
+* Use suffix `Entry` for ledger type of entities where make sense (alternative is `Record`)
 * For all the (`Company` dependent) documents use relation to a `Company` entity by default
 * Use packaging project for module to maintain the dependencies
