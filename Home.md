@@ -12,6 +12,6 @@ Welcome to the codbex-rhea wiki!
 * Place Master-Details entities in a separate perspective
 * Use `Dropdown` widget for hard dependencies with `Id` and `Name` for `Dropdown key` and `Dropdown value` respectively
 * Use `Item` suffix for the main `detail` entity of a given `master` e.g. `SalesOrderItem`
-* Use suffix `Entry` for ledger type of entities where make sense (alternative is `Record`)
+* Use suffix `Entry` for ledger type of entities where make sense e.g. JournalEntry (alternative is `Record` e.g. StockRecord)
 * For all the (`Company` dependent) documents use relation to a `Company` entity by default
 * Use packaging project for module to maintain the dependencies
