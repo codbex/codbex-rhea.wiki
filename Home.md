@@ -12,3 +12,4 @@ Welcome to the codbex-rhea wiki!
 * Use `Dropdown` widget for hard dependencies with `Id` and `Name` for `Dropdown key` and `Dropdown value` respectively
 * Use suffix `Entry` for ledger type of entities
 * For all the (`Company` dependent) documents use relation to a `Company` entity by default
+* Use packaging project for module to maintain the dependencies
