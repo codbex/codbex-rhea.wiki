@@ -4,7 +4,7 @@ Welcome to the codbex-rhea wiki!
 
 * Always have an `Id` property as primary key
 * Always have a `Name` property, could be in some cases plays as a compound string calculated from other key properties 
-* For `Document` types of entities e.g. Order, Invoice, etc. use UUID calculated property (TODO: to be added by default)
+* For `Document` types of entities e.g. Order, Invoice, etc. use UUID calculated property (e.g. `require("sdk/utils/uuid").random()`)
 * For fileds like `Net`, `VAT`, `Gross`, etc. use calculated field option e.g. `entity["Quantity"] * entity["Price"]`
 * Wherever needed use weak dependency via property `Reference` which holds the UUID of the referenced document
 * Always prefer a `type-safe` approach in modelling, e.g. having separate Customer and Supplier entities instead of a single Partner entity
