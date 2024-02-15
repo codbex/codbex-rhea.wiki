@@ -14,6 +14,6 @@ Welcome to the codbex-rhea wiki!
 * Use `Item` suffix for the main `detail` entity of a given `master` e.g. `SalesOrderItem`
 * Use suffix `Entry` for ledger type of entities where make sense e.g. `JournalEntry` (alternative is `Record` e.g. `StockRecord`)
 * For all the (`Company` dependent) documents use relation to a `Company` entity by default
-* Use project.json to maintain the dependencies
+* Use `project.json` to maintain the dependencies
 * Format date with `new Date(entity["Date"]).toISOString().slice(0, 10)` to display eg 2024-01-01
 * For money use DOUBLE with precision 16 and scale 2
