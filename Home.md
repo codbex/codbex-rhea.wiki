@@ -2,23 +2,24 @@ Welcome to the codbex-rhea wiki!
 
 **Best Practices**
 
-* Always have an `Id` property as primary key
-* Always have a `Name` property, could be in some cases plays as a compound string calculated from other key properties 
-* For `Document` types of entities e.g. Order, Invoice, etc. use UUID calculated property (e.g. `require("sdk/utils/uuid").random()`)
-* For fields like `Net`, `VAT`, `Gross`, etc. use calculated field option e.g. `entity["Quantity"] * entity["Price"]`
-* Wherever needed use weak dependency via property `Reference` which holds the UUID of the referenced document
-* Numbers generator used for e.g. `SO00000123`, `SI00004567` - at Entity Properties in the `Imports` add
+1. Always have an `Id` property as primary key
+1. Always have a `Name` property, could be in some cases plays as a compound string calculated from other key properties 
+1. For `Document` types of entities e.g. Order, Invoice, etc. use UUID calculated property (e.g. `require("sdk/utils/uuid").random()`)
+1. For fields like `Net`, `VAT`, `Gross`, etc. use calculated field option e.g. `entity["Quantity"] * entity["Price"]`
+1. Wherever needed use weak dependency via property `Reference` which holds the UUID of the referenced document
+1. Numbers generator used for e.g. `SO00000123`, `SI00004567` - at Entity Properties in the `Imports` add
 ```javascript
 import { NumberGeneratorService } from "/codbex-number-generator/service/generator";
 ```
 then in the calculated field e.g. `Number` on `Create` put `new NumberGeneratorService().generate(1)` where the digit parameter comes from [Numbers](https://github.com/codbex/codbex-number-generator/blob/main/codbex-number-generator/data/numbers.csv)
-* Always prefer a `type-safe` approach in modelling, e.g. having separate Customer and Supplier entities instead of a single Partner entity
-* Use CamelUpperCase for perspective names (no spaces in the keys)
-* Place Master-Details entities in a separate perspective
-* Use `Dropdown` widget for hard dependencies with `Id` and `Name` for `Dropdown key` and `Dropdown value` respectively
-* Use `Item` suffix for the main `detail` entity of a given `master` e.g. `SalesOrderItem`
-* Use suffix `Entry` for ledger type of entities where make sense e.g. `JournalEntry` (alternative is `Record` e.g. `StockRecord`)
-* For all the (`Company` dependent) documents use relation to a `Company` entity by default
-* Use `project.json` to maintain the dependencies
-* Format date with `new Date(entity["Date"]).toISOString().slice(0, 10)` to display eg 2024-01-01
-* For money use DECMIAL with precision 16 and scale 2
+1. Always prefer a `type-safe` approach in modelling, e.g. having separate Customer and Supplier entities instead of a single Partner entity
+1. Use CamelUpperCase for perspective names (no spaces in the keys)
+1. Place Master-Details entities in a separate perspective
+1. Use `Dropdown` widget for hard dependencies with `Id` and `Name` for `Dropdown key` and `Dropdown value` respectively
+1. Use `Item` suffix for the main `detail` entity of a given `master` e.g. `SalesOrderItem`
+1. Use suffix `Entry` for ledger type of entities where make sense e.g. `JournalEntry` (alternative is `Record` e.g. `StockRecord`)
+1. For all the (`Company` dependent) documents use relation to a `Company` entity by default
+1. Use `project.json` to maintain the dependencies
+1. Format date with `new Date(entity["Date"]).toISOString().slice(0, 10)` to display eg 2024-01-01
+1. For money use DECMIAL with precision 16 and scale 2
+1. For all the Properties like Prices, Total, etc. set WidgetType `Number` 
