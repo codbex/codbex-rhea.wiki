@@ -1,7 +1,10 @@
 Welcome to the codbex-rhea wiki!
 
 **Best Practices**
-
+1. Subfolder in git repo to be the same name as the git repo
+1. EDM file to have the same name as the git repo(eg. codbex-orders)
+1. Table prefix when generating an application should be `CODBEX`
+1. Entities should always be name with singular form(eg. account, journal entry, etc.)
 1. Always have an `Id` property as primary key
 1. Always have a `Name` property, could be in some cases plays as a compound string calculated from other key properties 
 1. For `Document` types of entities e.g. Order, Invoice, etc. use UUID calculated property (e.g. `require("sdk/utils/uuid").random()`)
