@@ -25,4 +25,6 @@ Welcome to the codbex-rhea wiki!
 1. Use `project.json` to maintain the dependencies
 1. Format date with `new Date(entity["Date"]).toISOString().slice(0, 10)` to display eg 2024-01-01
 1. For money use DECMIAL with precision 16 and scale 2
-1. For all the Properties like Prices, Total, etc. set WidgetType `Number` 
+1. For all the Properties like Prices, Total, etc. set WidgetType `Number`
+1. Core functionalities(e.g. `Print` in codbex-orders and codbex-invoices) should be integrated in the main projects.
+1. Functionalities that might depend on multiple project(e.g `Generate` for SalesOrder -> GoodsIssue in `codbex-orders-inventory-ext) should be in separate repository with `-ext` at the end of the name.
